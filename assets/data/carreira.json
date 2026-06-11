@@ -1,0 +1,216 @@
+{
+  "seo": {
+    "title": "Pedro Henrique Martinez | Mapa de Carreira em Tecnologia",
+    "description": "Mapa de carreira de Pedro H. Martinez, com objetivos profissionais, trilha de aprendizagem, habilidades, idiomas e contatos.",
+    "author": "Pedro Henrique Martinez",
+    "canonicalUrl": "https://exemplo.com/mapa-de-carreira/"
+  },
+  "profile": {
+    "name": "Pedro Henrique Martinez",
+    "headline": "Educacao, Web e Gestao de TI",
+    "photo": "assets/images/profile.jpg",
+    "photoAlt": "Foto profissional de Pedro Henrique Martinez",
+    "summary": "Desenvolvedor Web com foco em C# e ASP.NET, combinando formação técnica em Desenvolvimento de Sistemas com sólida bagagem em gestão e inteligência artificial. Possuo experiência prática na criação de soluções digitais, além de competências em e-commerce, prospecção e administração de negócios. Direciono meu mapa de carreira para a aprendizagem contínua e a inovação tecnológica, aplicando metodologias modernas e colaborativas para gerar impacto real no ecossistema de tecnologia.",
+    "achievements":[
+      {"achievements1": "Desenvolvimento do Projeto Aquamarine (DemoDay): Concepção e estruturação de um sistema inovador de monitoramento hídrico residencial, integrando Inteligência Artificial para detecção de vazamentos ocultos e combate ao desperdício."},
+      {"achievements1":"Desenvolvimento do Projeto StoreBooks (TCC): Criação de uma plataforma de impacto social e educacional que une e-commerce de livros a um ambiente de gestão de turmas para professores"},
+      {"achievements1": "Certificação em Prompt Engineering pela USP: Qualificação em engenharia de prompt para engenheiros de software pela USP (ESALQ), com credenciamento do MEC."}
+    ],
+    "cvUrl": "assets/docs/Pedro Henrique Martinez - Currículo.pdf"
+  },
+  "contacts": [
+    {
+      "label": "Email: henriquepedromartinez@gmail.com",
+      "url": "https://mail.google.com/mail/?view=cm&fs=1&to=henriquepedromartinez@gmail.com"
+    },
+    {
+      "label": "Linkedin.com/Pedro Martinez",
+      "url": "https://www.linkedin.com/in/ph-martinez/"
+    },
+    {
+      "label": "Github.com/Pedro Martinez",
+      "url": "https://github.com/henriquepedromartinez-dotcom"
+    }
+  ],
+  "careerSteps": [
+    {
+      "title": "Programador",
+      "description": "Focar na tradução de especificações lógicas e pequenas tarefas em linhas de código funcionais, atuando sob supervisão direta e concentrado na sintaxe e execução imediata.",
+      "softSkills": [
+        "Vontade de aprender e buscar soluções básicas antes de pedir ajuda.",
+        "Atenção a detalhes e capacidade de seguir instruções técnicas estritas.",
+        "Resiliência para lidar com erros de sintaxe e depuração diária de código."
+      ],
+      "roadmap": [
+        "Lógica de programação",
+        "Sintaxe da linguagem",
+        "Estruturas de dados",
+        "Git e GitHub",
+        "Ferramentas de debug"
+      ]
+    },
+    {
+      "title": "Desenvolvedor de Software Júnior",
+      "description": "Construir partes delimitadas de aplicações, escrever testes básicos e documentar o próprio código, contando com o apoio de profissionais mais experientes para evoluir.",
+      "softSkills": [
+        "Comunicação clara para reportar dificuldades e progresso das tarefas.",
+        "Trabalho colaborativo e abertura para receber feedbacks em revisões de código.",
+        "Proatividade para explorar novas ferramentas e boas práticas de mercado."
+      ],
+      "roadmap": [
+        "Linguagens de programação",
+        "APIs RESTful",
+        "Bancos de dados",
+        "Testes unitários",
+        "Assistentes de IA"
+      ]
+    },
+    {
+      "title": "Desenvolvedor de Software Pleno",
+      "description": "Atuar com autonomia na entrega de funcionalidades completas, participar ativamente de decisões técnicas do time e garantir a qualidade do código através de testes robustos.",
+      "softSkills": [
+        "Responsabilidade sobre as entregas pontuais e qualidade dos prazos combinados.",
+        "Capacidade de explicar e defender escolhas técnicas para o time.",
+        "Pensamento crítico para avaliar o impacto da solução no negócio."
+      ],
+      "roadmap": [
+        "Frameworks de mercado",
+        "Modelagem de dados",
+        "Design Patterns",
+        "Testes automatizados",
+        "Metodologias ágeis"
+      ]
+    },
+    {
+      "title": "Analista de Sistemas",
+      "description": "Levantar requisitos de negócio, mapear processos e traduzir as necessidades dos usuários e clientes em especificações técnicas e regras claras para os desenvolvedores.",
+      "softSkills": [
+        "Excelente comunicação interpessoal e empatia para entender as dores do cliente.",
+        "Pensamento analítico estruturado para resolver problemas complexos de fluxos.",
+        "Habilidade de negociação e alinhamento de expectativas entre áreas corporativas."
+      ],
+      "roadmap": [
+        "Engenharia de requisitos",
+        "Modelagem de processos",
+        "Consultas SQL",
+        "Integração de sistemas",
+        "Jira e Confluence"
+      ]
+    },
+    {
+      "title": "Engenheiro de Software",
+      "description": "Projetar, desenvolver e sustentar sistemas de software aplicando princípios rigorosos de engenharia, garantindo que o ciclo de vida do produto seja escalável e efficiente.",
+      "softSkills": [
+        "Visão sistêmica e holística de ponta a ponta do ecossistema do produto.",
+        "Liderança técnica e mentoria para desenvolvedores menos experientes.",
+        "Comunicação assíncrona eficiente para alinhamento com times multidisciplinares."
+      ],
+      "roadmap": [
+        "Arquitetura de software",
+        "Cultura DevOps",
+        "Computação em nuvem",
+        "Princípios SOLID",
+        "Observabilidade de sistemas"
+      ]
+    },
+    {
+      "title": "Arquiteto de Software",
+      "description": "Definir as diretrizes tecnológicas estruturais de longo prazo de uma organização, escolhendo padrões, tecnologias e ferramentas que garantam alta disponibilidade, segurança e escalabilidade.",
+      "softSkills": [
+        "Comunicação estratégica e persuasão para influenciar stakeholders e diretores.",
+        "Tomada de decisão sob alta pressão e riscos técnicos elevados.",
+        "Visão estratégica de negócios alinhada à evolução tecnológica da empresa."
+      ],
+      "roadmap": [
+        "Padrões arquiteturais",
+        "System Design",
+        "Segurança da informação",
+        "Governança tecnológica",
+        "Mensageria e cache"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Front-end",
+      "skills": [
+        {
+          "name": "HTML, CSS e JavaScript",
+          "level": 85
+        },
+        {
+          "name": "React",
+          "level": 70
+        },
+        {
+          "name": "Figma",
+          "level": 67
+        }
+      ]
+    },
+    
+    {
+      "title": "Back-end e Banco de Dados",
+      "skills": [
+        {
+          "name": "C# e ASP.NET",
+          "level": 65
+        },
+        {
+          "name": "SQL Server",
+          "level": 60
+        }
+      ]
+    },
+    {
+      "title": "Inteligencia Artificial",
+      "skills": [
+        {
+          "name": "Engenharia de prompt",
+          "level": 82
+        },
+        {
+          "name": "n8n",
+          "level": 48
+        },
+        {
+          "name": "Agentes de IA",
+          "level": 58
+        }
+      ]
+    },
+    {
+      "title": "Comunicação e Organização de Projetos",
+      "skills": [
+        {
+          "name": "Comunicação clara e objetiva",
+          "level": 88
+        },
+        {
+          "name": "Trello e Metodologias ágeis",
+          "level": 60
+        }
+      ]
+    }
+  ],
+  "otherSkills": [
+    "Git",
+    "Documentação",
+    "Code review",
+    "Empreendedorismo",
+    "Proatividade",
+    "Adaptabilidade",
+    "Autodidatismo"
+  ],
+  "languages": [
+    {
+      "name": "Português",
+      "level": "Nativo"
+    },
+    {
+      "name": "Ingles",
+      "level": "Básico"
+    }
+    
+  ]
+}
