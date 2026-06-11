@@ -1,117 +1,62 @@
-# Mapa de Carreira
+# 🚀 Mapa de Carreira — Pedro Henrique Martinez
 
-Este repositório contém um site estático para apresentar um mapa de carreira em formato de currículo online. A página principal é o `index.html`, mas os dados exibidos na tela são carregados a partir do arquivo `assets/data/carreira.json`.
+> Documento desenvolvido para apresentação no Instituto PROA com o objetivo de demonstrar minha trajetória profissional planejada, meus objetivos de carreira e as etapas necessárias para alcançar posições de maior impacto na área de tecnologia.
 
-A ideia do projeto é separar estrutura, dados e apresentação:
+---
 
-- `index.html`: estrutura da página.
-- `assets/data/carreira.json`: textos, contatos, habilidades, idiomas, roadmap e link do currículo.
-- `assets/js/carreira-json.js`: lê o JSON e monta o conteúdo na página.
-- `assets/images/profile.jpg`: foto de perfil.
-- `assets/css/`: arquivos de estilo usados pelo layout.
+# 👋 Quem sou eu
 
-## Como atualizar os dados
+Meu nome é **Pedro Henrique Martinez** e minha trajetória é movida pela curiosidade, pela tecnologia e pela vontade constante de transformar ideias em soluções reais.
 
-Para alterar as informações do mapa de carreira, edite o arquivo:
+Desde cedo desenvolvi interesse por negócios, comunicação digital e desenvolvimento de sistemas. Ao longo da minha formação técnica, experiências profissionais e projetos pessoais, percebi que a tecnologia não é apenas uma área de atuação, mas uma ferramenta capaz de resolver problemas, criar oportunidades e gerar impacto na vida das pessoas.
 
-```text
-assets/data/carreira.json
-```
+Minha jornada começou explorando áreas como vendas, empreendedorismo e marketing digital, passando pela criação e administração de negócios próprios e pela gestão de mídias sociais. Essas experiências me ensinaram habilidades fundamentais como comunicação, negociação, organização, liderança e visão de mercado.
 
-Os principais campos são:
+Com o tempo, encontrei no desenvolvimento de software o caminho ideal para unir criatividade, lógica e inovação.
 
-- `seo`: título, descrição, autor e URL canônica da página.
-- `profile`: nome, resumo, foto, texto alternativo da foto e link do currículo.
-- `contacts`: lista de contatos, como e-mail, LinkedIn e GitHub.
-- `careerSteps`: etapas do mapa de carreira, com descrição, soft skills e roadmap.
-- `skillGroups`: grupos de habilidades com nível de conhecimento.
-- `otherSkills`: outras competências.
-- `languages`: idiomas e níveis.
+Hoje meu objetivo é construir uma carreira sólida como profissional de tecnologia, evoluindo continuamente até alcançar posições estratégicas e de liderança.
 
-Depois de editar o JSON, confira se o arquivo continua válido. Atenção especial para:
+---
 
-- usar aspas duplas em textos e nomes de campos;
-- separar itens com vírgula;
-- evitar vírgula sobrando no último item de uma lista ou objeto;
-- manter os caminhos corretos para arquivos, como imagens e currículo.
+# 🎯 Objetivo Profissional
 
-## Currículo em PDF
+Tornar-me um profissional de referência no desenvolvimento de software, com especialização em soluções backend utilizando o ecossistema .NET, arquitetura de sistemas escaláveis, inteligência artificial aplicada e produtos digitais.
 
-Não se esqueça de anexar o curriculum vitae em português ao projeto.
+Busco atuar em projetos que gerem impacto real para usuários, empresas e comunidades, utilizando tecnologia para solucionar problemas complexos de forma eficiente e inovadora.
 
-Uma sugestão é criar uma pasta para documentos, por exemplo:
+---
 
-```text
-assets/docs/curriculo.pdf
-```
+# 📌 Finalidade deste Mapa de Carreira
 
-Depois, atualize o campo `cvUrl` em `assets/data/carreira.json`:
+Este mapa de carreira foi elaborado como parte de uma atividade proposta pelo **Instituto PROA**, com a finalidade de apresentar de forma clara minha visão de futuro profissional, minhas aspirações na área de tecnologia e o caminho que pretendo percorrer para alcançar meus objetivos.
 
-```json
-"cvUrl": "assets/docs/curriculo.pdf"
-```
+Mais do que um simples planejamento, este documento funciona como um guia estratégico para orientar minhas decisões acadêmicas, profissionais e pessoais ao longo dos próximos anos. Ele representa meu compromisso com o desenvolvimento contínuo, a busca por conhecimento e a construção de uma carreira sólida e relevante no mercado de tecnologia.
 
-Antes de publicar, teste o botão **Baixar currículo em PDF** e confirme que o arquivo abre corretamente.
+---
 
-## Como testar localmente
+# 🧭 Para que serve este Mapa de Carreira?
 
-Como o site carrega os dados com `fetch`, abrir o `index.html` diretamente pelo navegador pode não funcionar em alguns casos. O ideal é testar usando um servidor local.
+Este mapa de carreira tem como principais objetivos:
 
-Se você tiver Python instalado, rode na raiz do repositório:
+* Definir metas profissionais de curto, médio e longo prazo;
+* Identificar as competências técnicas e comportamentais necessárias para minha evolução profissional;
+* Orientar meu processo de aprendizado e desenvolvimento contínuo;
+* Servir como referência para acompanhar meu progresso ao longo da carreira;
+* Demonstrar minha visão profissional, planejamento e comprometimento com o crescimento na área de tecnologia;
+* Auxiliar na tomada de decisões relacionadas a estudos, certificações, projetos e oportunidades profissionais.
 
-```bash
-python -m http.server 8000
-```
+---
 
-Depois acesse:
+# 🌟 Minha Visão para o Futuro
 
-```text
-http://localhost:8000
-```
+Acredito que uma carreira de sucesso é construída por meio de planejamento, dedicação e aprendizado constante.
 
-Também é possível usar extensões como Live Server no VS Code.
+Este mapa representa não apenas onde desejo chegar, mas também o compromisso que assumo com minha própria evolução. Cada experiência, projeto, curso e desafio será uma oportunidade para desenvolver novas habilidades e me aproximar dos objetivos que defini para minha trajetória profissional.
 
-Antes de considerar o site pronto, teste:
+Meu propósito é utilizar a tecnologia para criar soluções que gerem valor para pessoas, empresas e comunidades, construindo uma carreira baseada em inovação, impacto e crescimento contínuo.
 
-- se o nome, resumo, habilidades, idiomas e mapa de carreira aparecem corretamente;
-- se a foto de perfil carrega;
-- se o currículo em PDF abre;
-- se todos os links de contato funcionam;
-- se os links internos do menu levam para as seções corretas;
-- se não há erros no console do navegador;
-- se a página funciona bem no celular e no computador.
+---
 
-## Como publicar no GitHub Pages
+**Pedro Henrique Martinez**
 
-1. Envie o repositório para o GitHub.
-2. No GitHub, abra o repositório.
-3. Vá em **Settings**.
-4. No menu lateral, clique em **Pages**.
-5. Em **Build and deployment**, selecione:
-   - **Source**: `Deploy from a branch`
-   - **Branch**: `main` ou `master`
-   - **Folder**: `/ (root)`
-6. Clique em **Save**.
-
-Depois de alguns minutos, o GitHub Pages vai gerar uma URL parecida com:
-
-```text
-https://seu-usuario.github.io/nome-do-repositorio/
-```
-
-Quando a página estiver publicada, atualize o campo `canonicalUrl` em `assets/data/carreira.json` com a URL real do GitHub Pages:
-
-```json
-"canonicalUrl": "https://seu-usuario.github.io/nome-do-repositorio/"
-```
-
-## Checklist antes de entregar
-
-- Atualizar todos os dados em `assets/data/carreira.json`.
-- Substituir a foto em `assets/images/profile.jpg`, se necessário.
-- Anexar o curriculum vitae em português.
-- Atualizar o campo `cvUrl` com o caminho correto do PDF.
-- Testar todos os links.
-- Testar o site localmente com servidor.
-- Publicar no GitHub Pages.
-- Abrir a URL publicada e testar tudo novamente.
+*"Transformar problemas em soluções através da tecnologia, da inovação e do aprendizado contínuo."*
