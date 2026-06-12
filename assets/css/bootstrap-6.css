@@ -283,6 +283,7 @@ h6, .h6 {
 p {
   margin-top: 0;
   margin-bottom: 1rem;
+  text-shadow: 1px 1px 3px rgba(255, 242, 242, 0.726);
 }
 
 abbr[title] {
@@ -11794,7 +11795,7 @@ a.theme-btn-on-bg:hover, a.theme-btn-on-bg:focus, a.theme-btn-on-bg:active, .the
 }
 
 .resume-header .name {
-  font-size: 2.25rem;
+  /* font-size: 2.25rem; */
   letter-spacing: 0.175rem;
   font-weight: 900;
 }
@@ -11917,6 +11918,9 @@ a.theme-btn-on-bg:hover, a.theme-btn-on-bg:focus, a.theme-btn-on-bg:active, .the
   font-size: 1.25rem;
   position: relative;
   color: #c90c0c;
+  
+  /* Sombra preta suave: 1px para a direita, 1px para baixo, 3px de desfoque */
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.37);
 }
 
 .resume-section-title:after {
